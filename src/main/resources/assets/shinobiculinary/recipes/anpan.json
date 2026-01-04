@@ -1,0 +1,9 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": [
+    { "item": "shinobiculinary:wheat_flour" },
+    { "item": "shinobiculinary:redbean" },
+    { "item": "minecraft:sugar" }
+  ],
+  "result": { "item": "shinobiculinary:anpan", "count": 1 }
+}

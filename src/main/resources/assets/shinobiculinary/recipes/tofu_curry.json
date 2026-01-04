@@ -1,0 +1,11 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": [
+    { "item": "shinobiculinary:cooked_rice" },
+    { "item": "minecraft:baked_potato" },
+    { "item": "minecraft:carrot" },
+    { "item": "shinobiculinary:wheat_flour" },
+    { "item": "shinobiculinary:soy_sauce" }
+  ],
+  "result": { "item": "shinobiculinary:tofu_curry", "count": 1 }
+}

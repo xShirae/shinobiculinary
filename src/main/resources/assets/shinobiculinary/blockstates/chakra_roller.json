@@ -1,0 +1,8 @@
+{
+  "variants": {
+    "facing=north": { "model": "shinobiculinary:chakra_roller" },
+    "facing=south": { "model": "shinobiculinary:chakra_roller", "y": 180 },
+    "facing=west":  { "model": "shinobiculinary:chakra_roller", "y": 270 },
+    "facing=east":  { "model": "shinobiculinary:chakra_roller", "y": 90 }
+  }
+}

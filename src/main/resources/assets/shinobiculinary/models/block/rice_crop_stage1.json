@@ -1,0 +1,4 @@
+{
+  "parent": "block/crop",
+  "textures": { "crop": "shinobiculinary:block/rice_stage1" }
+}

@@ -1,0 +1,12 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": [
+    { "item": "shinobiculinary:cooked_soybean" },
+    { "item": "minecraft:wheat" },
+    [
+      { "item": "minecraft:red_mushroom" },
+      { "item": "minecraft:brown_mushroom" }
+    ]
+  ],
+  "result": { "item": "shinobiculinary:moromi", "count": 1 }
+}

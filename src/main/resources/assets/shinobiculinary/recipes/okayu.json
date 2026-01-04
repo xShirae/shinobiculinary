@@ -1,0 +1,12 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": [
+    { "item": "shinobiculinary:cooked_rice" },
+    [
+      { "item": "minecraft:potato" },
+      { "item": "minecraft:carrot" }
+    ],
+    { "item": "minecraft:bowl" }
+  ],
+  "result": { "item": "shinobiculinary:okayu", "count": 1 }
+}

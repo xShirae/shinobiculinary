@@ -1,0 +1,9 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": [
+    { "item": "shinobiculinary:cooked_rice" },
+    { "item": "shinobiculinary:kelp" },
+    { "item": "minecraft:cooked_fish", "data": 32767 }
+  ],
+  "result": { "item": "shinobiculinary:onigiri", "count": 2 }
+}

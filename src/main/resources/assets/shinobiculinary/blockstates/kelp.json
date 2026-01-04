@@ -1,0 +1,8 @@
+{
+  "variants": {
+    "facing=north": { "model": "shinobiculinary:kelp", "y": 180 },
+    "facing=south": { "model": "shinobiculinary:kelp", "y": 0 },
+    "facing=west":  { "model": "shinobiculinary:kelp", "y": 90 },
+    "facing=east":  { "model": "shinobiculinary:kelp", "y": 270 }
+  }
+}

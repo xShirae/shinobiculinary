@@ -1,0 +1,8 @@
+{
+  "variants": {
+    "facing=north": { "model": "shinobiculinary:chakra_mill" },
+    "facing=south": { "model": "shinobiculinary:chakra_mill", "y": 180 },
+    "facing=west":  { "model": "shinobiculinary:chakra_mill", "y": 270 },
+    "facing=east":  { "model": "shinobiculinary:chakra_mill", "y": 90 }
+  }
+}

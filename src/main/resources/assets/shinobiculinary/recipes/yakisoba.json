@@ -1,0 +1,11 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": [
+    { "item": "shinobiculinary:noodles" },
+    { "item": "shinobiculinary:soy_sauce" },
+    { "item": "minecraft:carrot" },
+    { "item": "minecraft:sugar" },
+    { "item": "shinobiculinary:tofu" }
+  ],
+  "result": { "item": "shinobiculinary:yakisoba", "count": 1 }
+}

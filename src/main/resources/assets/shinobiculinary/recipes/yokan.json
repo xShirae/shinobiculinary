@@ -1,0 +1,9 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": [
+    { "item": "shinobiculinary:redbean" },
+    { "item": "minecraft:sugar" },
+    { "item": "shinobiculinary:boiled_kelp" }
+  ],
+  "result": { "item": "shinobiculinary:yokan", "count": 1 }
+}

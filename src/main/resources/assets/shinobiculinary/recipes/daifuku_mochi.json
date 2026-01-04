@@ -1,0 +1,9 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": [
+    { "item": "shinobiculinary:mochi" },
+    { "item": "shinobiculinary:yokan" },
+    { "item": "minecraft:sugar" }
+  ],
+  "result": { "item": "shinobiculinary:daifuku_mochi", "count": 1 }
+}

@@ -1,0 +1,4 @@
+{
+  "parent": "block/crop",
+  "textures": { "crop": "shinobiculinary:block/redbean_stage3" }
+}

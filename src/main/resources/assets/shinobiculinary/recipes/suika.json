@@ -1,0 +1,8 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": [
+    { "item": "shinobiculinary:ground_kelp" },
+    { "item": "minecraft:melon" }
+  ],
+  "result": { "item": "shinobiculinary:suika", "count": 1 }
+}

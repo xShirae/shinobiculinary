@@ -1,0 +1,10 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": [
+    { "item": "shinobiculinary:tofu" },
+    { "item": "shinobiculinary:boiled_kelp" },
+    { "item": "minecraft:water_bucket" },
+    { "item": "shinobiculinary:moromi" }
+  ],
+  "result": { "item": "shinobiculinary:tofu_soup", "count": 1 }
+}
